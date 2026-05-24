@@ -1,0 +1,199 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+    
+
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+  
+    
+}
+
+.paragrafo{
+    text-decoration: none;
+    font-weight: 400;
+    font-size: 18px;
+}
+#ladoA{
+    
+    height: 100vh;
+    width: 22%;
+    background-color: rgb(235, 235, 235);
+    position: fixed;
+    
+    
+}
+#ladoB{
+    height: 100vh;
+    width: 78%;
+    background-color: rgb(255, 255, 255);
+    position: absolute;
+    left: 22%;
+}
+#alinhamento-header{
+    display: flex;
+    justify-content: center;
+    position: relative;
+    top: 50px;
+}
+#lowie{
+    position: fixed;
+    top: 25vh;
+    text-align: center;
+    font-size: 24px;
+    font-weight: 700;
+}
+#formulario{
+    position: fixed;
+    top: 85vh;
+}
+
+
+#imagem1{
+    display: flex;
+    align-content: center;
+    justify-content: left;
+    height: 120vh;
+    width: 70vh;
+    object-fit: cover;
+}
+#formulario h1{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    font-size: 15px;
+    position: absolute;
+    right: 65px;
+}
+#formulario  form input{
+    height: 52px;
+    width: 224px;
+    border-radius: 5px;
+    text-align: center;
+    font-size: 16px;
+}
+#imagemh{
+    width: 50vh;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+}
+#imagemheader{
+    display: flex;
+    justify-content: center;
+    
+}
+#imagemheader img{
+    
+    
+    border-radius: 50%;
+    object-fit: cover;
+    height: 18vh;
+    width: 18vh;
+    
+}
+#opcoes{
+    display: flex;
+    justify-items: center;
+    position: fixed;
+    top: 30vh;
+    
+    
+    
+    
+    
+}
+#links{
+    position: absolute;
+    right: -45px;
+    list-style: none;
+    font-weight: 600;
+    text-align: center;
+     display: inline-block;
+     padding-top: 20px;
+     color: grey;
+}
+#links li{
+    padding-top: 10px;
+}
+#links li a{
+    text-decoration: none;
+    color: rgb(44, 44, 44);
+}
+
+#textodireita{
+    
+    display: flex;
+    justify-content: flex-end;
+}
+
+#titulo{
+    
+    display: flex;
+    justify-content: center;
+    
+}
+
+
+#titulo div{
+    font-size: 40px;
+    font-weight: 800;
+}
+#titulo2{
+    color: rgb(163, 149, 67);
+    border-radius: 80px;
+}
+
+#texto-titulo{
+    color: gray;
+}
+
+#textoimagem{
+    
+    position: absolute;
+    right: 100px;
+    top: 190px;
+    padding-top: 5px;
+    font-weight: 600;
+    
+}
+#texto{
+    background-color: white;
+    height: 100vh;
+    width: 700px;
+    display: flex;
+    justify-content: flex-end;
+    
+}
+#cl{
+    position: relative;
+    top: -20px;
+}
+#fadedgray{
+    font-size: 70px;
+    position: absolute;
+    top: -50px;
+    left: -20px;
+    color: gray;
+    opacity: 15%;
+}
+    #hello{
+        font-size: 30px;
+        color: gray;
+        opacity: 35%;
+        font-weight: 400;
+    }
+    #hellolui{
+        position: relative;
+        top: 20vh;
+    }
+    #ladoB2{
+
+        width: 78000px;
+        height: 10000px;
+        background-color: aqua;
+    }
+    body{
+    height: 500vh;
+    }
